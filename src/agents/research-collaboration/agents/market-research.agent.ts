@@ -1,13 +1,13 @@
-import { llm } from "../../../../config/llm";
+import { llm } from "../../../config/llm";
 
 import type {
   AgentAssignment,
   CollaborativeFinding,
   ResearchCollaborationState,
-} from "../../collaboration.schema";
+} from "../collaboration.schema";
 
-import { runResearchWorker } from "../../../../modules/research-execution/services/research-worker.service";
-import { extractAndValidateEvidence } from "../../../../modules/research-execution/services/research-evidence.service";
+import { runResearchWorker } from "../../../modules/research-execution/services/research-worker.service";
+import { extractAndValidateEvidence } from "../../../modules/research-execution/services/research-evidence.service";
 
 export interface SpecializedAgentResult {
   agentRole: "market_research" | "technical_research" | "regulatory_research";
